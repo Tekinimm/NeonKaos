@@ -2,9 +2,6 @@
 
 **Neon Chaos** is a high-speed, reflex-based arcade survival game built entirely in **Java**. It features smooth physics, dynamic difficulty scaling, and psychedelic visual effects—all contained within a single file.
 
-![Game Screenshot](https://via.placeholder.com/800x400?text=Add+Your+Screenshot+Here)
-*(Replace the link above with a screenshot or GIF of your gameplay)*
-
 ## 🎮 Gameplay Features
 
 * **Hyper-Fast Controls:** The player follows the mouse cursor instantly. No keyboard lag.
@@ -24,8 +21,6 @@ You don't need an IDE to run this game. You can run it directly from your termin
 
 1.  **Clone the repository** (or download the `NeonKaos.java` file):
     ```bash
-    git clone [https://github.com/YOUR_USERNAME/NeonKaos.git](https://github.com/YOUR_USERNAME/NeonKaos.git)
-    cd NeonKaos
     ```
 
 2.  **Compile the game:**
